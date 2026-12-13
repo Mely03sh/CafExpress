@@ -76,7 +76,7 @@ export function HeroSection({
     }
 
     setErrors({});
-    const refNumber = `CFM-${Math.floor(1000 + Math.random() * 9000)}`;
+    const refNumber = `CXP-${Math.floor(1000 + Math.random() * 9000)}`;
     setSubmittedLead({
       reference: refNumber,
       fullName: fullName.trim(),
@@ -88,9 +88,9 @@ export function HeroSection({
 
   const whatsappUrl = submittedLead
     ? `https://api.whatsapp.com/send?phone=573104567890&text=${encodeURIComponent(
-        `Hola CaféMática Colombia, mi referencia es ${submittedLead.reference}. Soy ${submittedLead.fullName} de ${submittedLead.city} y quiero cotizar: ${submittedLead.solution}.`
+        `Hola Cafexpress Colombia, mi referencia es ${submittedLead.reference}. Soy ${submittedLead.fullName} de ${submittedLead.city} y quiero cotizar: ${submittedLead.solution}.`
       )}`
-    : 'https://api.whatsapp.com/send?phone=573104567890&text=Hola%20Caf%C3%A9M%C3%A1tica%20Colombia%2C%20quiero%20informaci%C3%B3n%20sobre%20kioscos%20y%20estaciones%20de%20caf%C3%A9.';
+    : 'https://api.whatsapp.com/send?phone=573104567890&text=Hola%20Cafexpress%20Colombia%2C%20quiero%20informaci%C3%B3n%20sobre%20kioscos%20y%20estaciones%20de%20caf%C3%A9.';
 
   return (
     <section
@@ -155,7 +155,7 @@ export function HeroSection({
               data-active-slide={activeSlide}
               role="region"
               aria-roledescription="carrusel"
-              aria-label="Galería automática de estaciones de café CaféMática"
+              aria-label="Galería automática de estaciones de café Cafexpress"
               className="mt-6 overflow-hidden rounded-2xl border border-amber-200/25 bg-[#120A06] shadow-2xl"
             >
               <div className="relative aspect-[16/9] w-full max-h-[355px]">

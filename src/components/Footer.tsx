@@ -10,7 +10,7 @@ export function Footer() {
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-8 border-b border-white/15 pb-10 md:grid-cols-4">
             <div className="md:col-span-2">
-              <p className="font-display text-xl font-bold text-white">CaféMática</p>
+              <p className="font-display text-xl font-bold text-white">Cafexpress</p>
               <p className="mt-3 max-w-md text-sm leading-relaxed text-stone-300">
                 Estaciones automáticas de café especial colombiano en grano, barras corporativas y kioscos de bebidas frías 24/7. Equipos llave en mano sin cobro de regalías mensuales.
               </p>
@@ -33,8 +33,8 @@ export function Footer() {
                   </a>
                 </li>
                 <li>
-                  <a href="mailto:contacto@cafematica.co" className="hover:text-amber-300">
-                    contacto@cafematica.co
+                  <a href="mailto:contacto@cafexpress.co" className="hover:text-amber-300">
+                    contacto@cafexpress.co
                   </a>
                 </li>
               </ul>
@@ -72,7 +72,7 @@ export function Footer() {
           </div>
 
           <div className="flex flex-col items-start justify-between gap-4 pt-6 text-xs text-stone-400 sm:flex-row sm:items-center">
-            <p>© 2026 CaféMática Colombia S.A.S. Todos los derechos reservados.</p>
+            <p>© 2026 Cafexpress Colombia S.A.S. Todos los derechos reservados.</p>
             <p>Precios y proyecciones expresadas en pesos colombianos (COP).</p>
           </div>
         </div>
@@ -80,10 +80,10 @@ export function Footer() {
 
       {/* Compact single floating WhatsApp button */}
       <a
-        href="https://api.whatsapp.com/send?phone=573104567890&text=Hola%20Caf%C3%A9M%C3%A1tica%20Colombia%2C%20quisiera%20recibir%20informaci%C3%B3n%20sobre%20kioscos%20de%20caf%C3%A9."
+        href="https://api.whatsapp.com/send?phone=573104567890&text=Hola%20Cafexpress%20Colombia%2C%20quisiera%20recibir%20informaci%C3%B3n%20sobre%20kioscos%20de%20caf%C3%A9."
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Escribir por WhatsApp a CaféMática Colombia"
+        aria-label="Escribir por WhatsApp a Cafexpress Colombia"
         title="Asesoría por WhatsApp"
         className="fixed right-5 bottom-5 z-30 inline-flex h-12 w-12 items-center justify-center rounded-full bg-emerald-600 text-white shadow-lg transition-transform duration-150 hover:scale-105 hover:bg-emerald-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600"
       >
@@ -117,7 +117,7 @@ export function Footer() {
               </button>
             </div>
             <p className="mt-4 text-sm leading-relaxed text-stone-600">
-              En cumplimiento de la Ley Estatutaria 1581 de 2012 y el Decreto 1377 de 2013 de la República de Colombia, los datos ingresados en los formularios de CaféMática Colombia serán utilizados exclusivamente para enviar cotizaciones comerciales, estudios de viabilidad y agendar asesorías técnicas. Puedes solicitar la actualización o supresión de tu información escribiendo a contacto@cafematica.co.
+              En cumplimiento de la Ley Estatutaria 1581 de 2012 y el Decreto 1377 de 2013 de la República de Colombia, los datos ingresados en los formularios de Cafexpress Colombia serán utilizados exclusivamente para enviar cotizaciones comerciales, estudios de viabilidad y agendar asesorías técnicas. Puedes solicitar la actualización o supresión de tu información escribiendo a contacto@cafexpress.co.
             </p>
             <div className="mt-6 flex justify-end">
               <button

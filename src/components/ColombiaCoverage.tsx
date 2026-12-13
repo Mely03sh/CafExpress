@@ -128,7 +128,7 @@ export function ColombiaCoverage() {
                 viewBox="0 0 100 115"
                 className="h-full w-full"
                 role="img"
-                aria-label="Mapa interactivo de cobertura de CaféMática en Colombia"
+                aria-label="Mapa interactivo de cobertura de Cafexpress en Colombia"
               >
                 <path
                   d="M37 8 L49 10 L56 16 L54 25 L62 32 L68 42 L79 47 L75 59 L68 68 L62 84 L55 98 L45 106 L37 92 L30 78 L22 68 L19 52 L24 38 L29 24 Z"

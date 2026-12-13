@@ -25,7 +25,7 @@ export function Navbar({ onRequestQuote }: NavbarProps) {
           className="inline-flex items-center gap-2 font-display text-xl font-bold tracking-tight text-[#1E110B] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-700"
         >
           <Coffee className="h-5 w-5 text-amber-700 shrink-0" aria-hidden="true" />
-          <span>CaféMática</span>
+          <span>Cafexpress</span>
         </a>
 
         {/* Zone 2: 5 concise single-line nav links */}

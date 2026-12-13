@@ -1,4 +1,10 @@
 import type { MachineModelId } from '../utils/roiCalculator';
+import heroCoffeeKioskImg from '../assets/images/hero_coffee_kiosk_1797178943146.jpg';
+import heroEspressoVendingImg from '../assets/images/hero_espresso_vending_1797178944977.jpg';
+import productColdBrewImg from '../assets/images/product_cold_brew_station_1797178945430.jpg';
+import productCorporateBaristaImg from '../assets/images/product_corporate_barista_1797178945741.jpg';
+import testimonialBogotaImg from '../assets/images/testimonial_cafe_bogota_1797178945912.jpg';
+import testimonialMedellinImg from '../assets/images/testimonial_cafe_medellin_1797178946700.jpg';
 
 export type ProductCategory = 'todas' | 'kioscos-retail' | 'oficinas-clinicas' | 'frios-especialidad';
 
@@ -15,7 +21,7 @@ export interface HeroSlide {
 export const HERO_SLIDES: HeroSlide[] = [
   {
     id: 'slide-kiosco',
-    imageUrl: '/src/assets/images/hero_coffee_kiosk_1797178943146.jpg',
+    imageUrl: heroCoffeeKioskImg,
     alt: 'Kiosco autónomo de café especial colombiano en atrio universitario y corporativo',
     tag: 'Formato Estrella en Colombia',
     title: 'Kiosco Barista Smart 24/7',
@@ -24,7 +30,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'slide-grano',
-    imageUrl: '/src/assets/images/hero_espresso_vending_1797178944977.jpg',
+    imageUrl: heroEspressoVendingImg,
     alt: 'Estación automática bean-to-cup con tolvas de café tostado y lector QR',
     tag: 'Oficinas, Bancos y Torres Empresariales',
     title: 'Estación Grano en Origen Doble Molino',
@@ -33,7 +39,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'slide-cold-brew',
-    imageUrl: '/src/assets/images/product_cold_brew_station_1797178945430.jpg',
+    imageUrl: productColdBrewImg,
     alt: 'Estación automática de cold brew y iced latte con iluminación ámbar en coworking',
     tag: 'Alta Rentabilidad · Gimnasios y Coworking',
     title: 'Estación Cold Brew & Bebidas Frías',
@@ -42,7 +48,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'slide-corporativa',
-    imageUrl: '/src/assets/images/product_corporate_barista_1797178945741.jpg',
+    imageUrl: productCorporateBaristaImg,
     alt: 'Barra autónoma de espresso y capuchino para clínicas, hoteles y salas VIP',
     tag: 'Clínicas, Hoteles y Salas Ejecutivas',
     title: 'Barra Autónoma Corporativa y Clínicas',
@@ -80,7 +86,7 @@ export const PRODUCTS: ProductItem[] = [
     monthlyProfitCop: '$8.2M – $13.5M COP/mes',
     spaceRequired: '2.0 m²',
     keyCapacity: 'Hasta 320 bebidas/día',
-    imageUrl: '/src/assets/images/hero_coffee_kiosk_1797178943146.jpg',
+    imageUrl: heroCoffeeKioskImg,
     specs: [
       'Doble molino cerámico profesional con ajuste automático de molienda',
       'Dispensador automático de vasos con tapa integrada libre de contacto',
@@ -100,7 +106,7 @@ export const PRODUCTS: ProductItem[] = [
     monthlyProfitCop: '$6.4M – $10.8M COP/mes',
     spaceRequired: '1.0 m²',
     keyCapacity: 'Hasta 200 tazas/día',
-    imageUrl: '/src/assets/images/hero_espresso_vending_1797178944977.jpg',
+    imageUrl: heroEspressoVendingImg,
     specs: [
       'Tolvas transparentes de 2.4 kg para exhibir grano tostado de origen',
       'Sistema de autolimpieza programable de boquillas con agua caliente',
@@ -120,7 +126,7 @@ export const PRODUCTS: ProductItem[] = [
     monthlyProfitCop: '$7.5M – $12.4M COP/mes',
     spaceRequired: '1.6 m²',
     keyCapacity: 'Hasta 220 vasos fríos/día',
-    imageUrl: '/src/assets/images/product_cold_brew_station_1797178945430.jpg',
+    imageUrl: productColdBrewImg,
     specs: [
       'Generador interno de hielo cristalino purificado con reservorio térmico',
       '3 líneas refrigeradas para leche entera, bebida vegetal de almendras y siropes',
@@ -140,7 +146,7 @@ export const PRODUCTS: ProductItem[] = [
     monthlyProfitCop: '$7.8M – $13.0M COP/mes',
     spaceRequired: '1.4 m²',
     keyCapacity: 'Hasta 260 tazas/día',
-    imageUrl: '/src/assets/images/product_corporate_barista_1797178945741.jpg',
+    imageUrl: productCorporateBaristaImg,
     specs: [
       'Grupo erogador metálico de grado comercial con caldera dual independiente',
       'Módulo de bajo ruido (< 52 dB) apto para bibliotecas y clínicas',
@@ -290,7 +296,7 @@ export const TESTIMONIALS: TestimonialCase[] = [
     metricBadge: '+$8.4M COP/mes netos · ROI en 4.8 meses',
     quote:
       'Instalamos el primer módulo en el lobby de un edificio de oficinas en Salitre y desde la semana dos superó 95 tazas diarias. El pago por QR hace que la fila fluya rapidísimo.',
-    imageUrl: '/src/assets/images/testimonial_cafe_bogota_1797178945912.jpg',
+    imageUrl: testimonialBogotaImg,
   },
   {
     id: 'case-medellin',
@@ -301,7 +307,7 @@ export const TESTIMONIALS: TestimonialCase[] = [
     metricBadge: '+$9.7M COP/mes netos · 108 bebidas/día',
     quote:
       'En el coworking los iced latte y cold brew se venden sin parar toda la tarde. Desde el celular reviso cuándo recargar grano y cuánto ha ingresado cada día.',
-    imageUrl: '/src/assets/images/testimonial_cafe_medellin_1797178946700.jpg',
+    imageUrl: testimonialMedellinImg,
   },
   {
     id: 'case-cali',
