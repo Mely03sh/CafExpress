@@ -1,0 +1,6 @@
+{
+  "name": "AcuaMática Colombia — Estaciones Automáticas de Agua y Vending 24/7",
+  "description": "Monta tu propia estación automática de agua purificada, productos de aseo, hielo o alimento para mascotas en Colombia. Sin regalías y con retorno estimado de 6 a 8 meses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
